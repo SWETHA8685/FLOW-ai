@@ -123,8 +123,6 @@ Do not upload confidential or sensitive datasets.
 The objective of FlowPilot AI is to make data analysis easier and more accessible through a simple web interface, automated statistical summaries, and interactive visualizations.
 
 👩‍💻 Developed By
-SREYA6235
-
-GitHub: @SREYA6235
+swetha
 
 Project Repository: FlowPilot AI PROJECT LIVE WORKING : https://drive.google.com/file/d/1Wf50_131Q0h3LfgjxpAds7Uv5VqLno1M/view?usp=drive_link
